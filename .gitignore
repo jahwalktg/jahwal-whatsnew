@@ -1,0 +1,5 @@
+CLAUDE.md
+source/cache/
+배포/
+__pycache__/
+*.pyc
